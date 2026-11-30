@@ -22,11 +22,8 @@
         p.mb-0 Este componente formativo tiene como propósito desarrollar en el aprendiz capacidades para participar en procesos de gestión comunitaria, abordar conflictos socioambientales y plantear estrategias de gobernanza que contribuyan a la coordinación de campañas ambientales. Para ello, incorpora herramientas de prospectiva, emprendimiento comunitario, formulación de proyectos, concertación, comunicación y planificación de acciones, orientadas a fortalecer la organización comunitaria, la apropiación social del territorio y el desarrollo sostenible.
 
 
-    .row.justify-content-center.align-items-center           
-      .col-lg-12
-        figure
-          .video
-            iframe(width="560" height="315" src="https://www.youtube.com/embed/vdPrCjWJSHo?si=X4NxENRo3LLXAua_" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+    
+
 
 </template>
 
